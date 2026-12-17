@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formatura • Dra. Tainá Jatobá</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Montserrat:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{marsala:'#6E2432',gold:'#A38160',cream:'#FAF7F2'},fontFamily:{script:['"Pinyon Script"','cursive'],serif:['"Cormorant Garamond"','serif'],sans:['Montserrat','sans-serif']}}}}
+</script>
+<style>
+body{background:#F4EFE7;color:#4A121B;overflow-x:hidden}
+.tj-box{display:inline-flex;align-items:center;justify-content:center;margin:auto}
+.tj-svg{display:block;width:auto;height:100%;overflow:visible}
+#capa{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:#DDD4C3;transition:opacity .9s,visibility .9s}
+#capa.aberto{opacity:0;visibility:hidden;pointer-events:none}
+#envelope{position:relative;width:100%;height:100%;max-width:480px;overflow:hidden;background:#EEE7DA;box-shadow:0 0 70px rgba(74,18,27,.18)}
+#envelope>svg{position:absolute;inset:0;width:100%;height:100%}
+#lacre{position:absolute;top:50%;left:50%;width:132px;height:132px;margin:-66px;padding:0;border:0;background:none;cursor:pointer;filter:drop-shadow(2px 8px 7px rgba(70,15,20,.38)) drop-shadow(0 1px 1px rgba(40,5,10,.45));transition:transform .35s}
+#lacre:hover{transform:scale(1.03)}
+#lacre>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#lacre .tj-seal{position:relative;z-index:2;height:52px;width:42px;display:flex;align-items:center;justify-content:center;filter:drop-shadow(-.6px -.6px 0 rgba(255,205,200,.42)) drop-shadow(.8px 1px .5px rgba(30,0,6,.68))}
+#dica{position:absolute;left:0;right:0;top:calc(50% + 92px);text-align:center;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:#9C8768}
+.fade-in-up{opacity:0;transform:translateY(18px);transition:.85s}
+.fade-in-up.visible{opacity:1;transform:none}
+</style>
+</head>
+<body class="font-sans">
+
+<div id="capa">
+  <div id="envelope">
+    <svg viewBox="0 0 400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <filter id="emb" x="-10%" y="-10%" width="120%" height="120%">
+          <feGaussianBlur in="SourceAlpha" stdDeviation=".6" result="b"/>
+          <feOffset in="b" dx=".9" dy="1" result="d"/><feFlood flood-color="#7d6748" flood-opacity=".5"/><feComposite in2="d" operator="in" result="ds"/>
+          <feOffset in="b" dx="-1.1" dy="-1.1" result="l"/><feFlood flood-color="#fff" flood-opacity=".95"/><feComposite in2="l" operator="in" result="hs"/>
+          <feMerge><feMergeNode in="ds"/><feMergeNode in="hs"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="bl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
+        <filter id="paper" x="0" y="0" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="4"/>
+          <feColorMatrix values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .28  0 0 0 .55 -.18"/>
+        </filter>
+        <linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3EDE2"/><stop offset="1" stop-color="#EAE2D4"/></linearGradient>
+        <linearGradient id="gb" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F2ECE1"/><stop offset="1" stop-color="#ECE4D7"/></linearGradient>
+        <radialGradient id="vi" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#8a7452" stop-opacity="0"/><stop offset="1" stop-color="#8a7452" stop-opacity=".22"/></radialGradient>
+      </defs>
+      <rect width="400" height="800" fill="#F0E8DD"/>
+      <polygon points="0,0 400,0 200,400" fill="url(#gt)"/>
+      <polygon points="0,800 400,800 200,400" fill="url(#gb)"/>
+      <path d="M0 0L200 400" stroke="#5a4630" stroke-opacity=".25" stroke-width="6" fill="none" filter="url(#bl)" transform="translate(-3 2)"/>
+      <path d="M400 0L200 400" stroke="#5a4630" stroke-opacity=".25" stroke-width="6" fill="none" filter="url(#bl)" transform="translate(3 2)"/>
+      <path d="M0 0L200 400M400 0L200 400" stroke="#B9AB94" stroke-width="1" fill="none"/>
+      <path d="M0 0L200 400" stroke="#fff" stroke-opacity=".7" stroke-width="1" fill="none" transform="translate(1.6 -.6)"/>
+      <path d="M0 800L200 400M400 800L200 400" stroke="#5a4630" stroke-opacity=".12" stroke-width="5" fill="none" filter="url(#bl)" transform="translate(-2 -1)"/>
+      <path d="M0 800L200 400M400 800L200 400" stroke="#fff" stroke-opacity=".9" stroke-width="1.3" fill="none"/>
+      <g id="vg" filter="url(#emb)" fill="#F6F1E8" stroke="#F6F1E8" stroke-linecap="round" stroke-linejoin="round"></g><g id="vv" fill="none" stroke="#CFC2AD" stroke-width=".5" stroke-opacity=".75" stroke-linecap="round"></g>
+      <rect width="400" height="800" fill="url(#vi)"/>
+      <rect width="400" height="800" filter="url(#paper)" style="mix-blend-mode:multiply" opacity=".65"/>
+    </svg>
+    <button id="lacre" type="button" aria-label="Abrir o convite">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <radialGradient id="wx" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#8e2236"/><stop offset=".5" stop-color="#681427"/><stop offset="1" stop-color="#3f0914"/></radialGradient>
+          <radialGradient id="wi" cx=".38" cy=".32" r=".85"><stop offset="0" stop-color="#a64638"/><stop offset=".6" stop-color="#8a2a2c"/><stop offset="1" stop-color="#6a1822"/></radialGradient>
+          <linearGradient id="rm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4e9e4" stop-opacity=".95"/><stop offset=".5" stop-color="#f4e9e4" stop-opacity=".1"/><stop offset="1" stop-color="#f4e9e4" stop-opacity=".5"/></linearGradient>
+          <filter id="bv" x="-10%" y="-10%" width="120%" height="120%">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/>
+            <feSpecularLighting in="b" surfaceScale="5" specularConstant=".9" specularExponent="22" lighting-color="#ffd9d4" result="s"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting>
+            <feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/>
+            <feComposite in="SourceGraphic" in2="s2" operator="arithmetic" k1="0" k2="1" k3=".32" k4="0"/>
+          </filter>
+        </defs>
+        <path d="M60 5C73 4 80 12 90 15C103 19 105 32 110 43C117 54 111 64 112 75C112 89 99 93 91 102C82 113 70 109 59 115C46 118 39 108 28 105C15 101 16 88 9 78C2 67 9 57 8 46C8 32 21 28 28 18C37 7 49 10 60 5Z" fill="url(#wx)" filter="url(#bv)"/>
+        <circle cx="60" cy="60" r="37" fill="url(#wi)" filter="url(#bv)"/>
+        <circle cx="60" cy="60" r="38.2" fill="none" stroke="url(#rm)" stroke-width="1.3"/>
+        <circle cx="60" cy="60" r="35" fill="none" stroke="rgba(35,0,8,.35)" stroke-width="1"/>
+      </svg>
+      <span class="tj-seal" aria-hidden="true">
+        <svg class="tj-svg" viewBox="-4 -4 108 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 18 H88 C86 24, 86 28, 88 33 C82 26, 76 22, 65 22 H55 V84 C55 96, 48 103, 38 103 V22 H35 C24 22, 18 26, 12 33 C14 28, 14 24, 12 18 Z" fill="#7D1D29"/>
+          <path d="M63 32 C69 32, 72 35, 72 42 V82 C72 103, 56 116, 36 116 C28 116, 22 112, 22 107 C22 102, 27 99, 32 101 C37 103, 41 106, 46 104 C56 100, 61 90, 61 78 V42 C61 36, 61 33, 63 32 Z" fill="#7D1D29"/>
+        </svg>
+      </span>
+    </button>
+    <p id="dica">Toque para abrir</p>
+  </div>
+</div>
+<script>
+(function(){
+  var g=document.getElementById('vg'),vv=document.getElementById('vv'),h='',v='',S=1,M=false,BC=0;
+  function rnd(){S|=0;S=S+0x6D2B79F5|0;var t=Math.imul(S^S>>>15,1|S);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}
+  function R(a,b){return a+(b-a)*rnd()}
+  function X(x){return M?400-x:x}
+  function A(a){return M?180-a:a}
+  function f(n){return n.toFixed(1)}
+  function T(x,y,a){return 'transform="translate('+f(X(x))+' '+f(y)+') rotate('+f(A(a))+')"'}
+  function pol(x,y,a,d){var r=a*Math.PI/180;return[x+Math.cos(r)*d,y+Math.sin(r)*d]}
+  function ln(x1,y1,x2,y2,w){h+='<path d="M'+f(X(x1))+' '+f(y1)+'L'+f(X(x2))+' '+f(y2)+'" fill="none" stroke-width="'+w+'"/>'}
+  function leaf(x,y,a,L){
+    var w=L*.34,tip=R(-.08,.08)*L,t=T(x,y,a);
+    h+='<path stroke="none" d="M0 0C'+f(L*.22)+' '+f(-w)+' '+f(L*.7)+' '+f(-w*.9+tip)+' '+f(L)+' '+f(tip)+'C'+f(L*.7)+' '+f(w*.9+tip)+' '+f(L*.22)+' '+f(w)+' 0 0Z" '+t+'/>';
+    v+='<path d="M0 0Q'+f(L*.5)+' '+f(tip*.3)+' '+f(L*.88)+' '+f(tip*.9)+'" '+t+'/>';
+  }
+  function flower(x,y,r,rot){r*=1.25;
+    var d='M0 0C'+f(-.5*r)+' '+f(-.1*r)+' '+f(-.64*r)+' '+f(-.8*r)+' '+f(-.2*r)+' '+f(-.97*r)+'Q0 '+f(-.84*r)+' '+f(.2*r)+' '+f(-.97*r)+'C'+f(.64*r)+' '+f(-.8*r)+' '+f(.5*r)+' '+f(-.1*r)+' 0 0Z',k,t;
+    for(k=0;k<5;k++){
+      t=T(x,y,rot+k*72);
+      h+='<path stroke="none" d="'+d+'" '+t+'/>';
+      v+='<path d="'+d+'" '+t+'/>';
+      v+='<path opacity=".6" d="M0 '+f(-.25*r)+'L0 '+f(-.66*r)+'M'+f(-.07*r)+' '+f(-.25*r)+'L'+f(-.22*r)+' '+f(-.6*r)+'M'+f(.07*r)+' '+f(-.25*r)+'L'+f(.22*r)+' '+f(-.6*r)+'" '+t+'/>';
+    }
+    for(k=0;k<9;k++){var an=k*40*Math.PI/180;h+='<circle stroke="none" cx="'+f(X(x)+Math.cos(an)*.3*r)+'" cy="'+f(y+Math.sin(an)*.3*r)+'" r="'+f(Math.max(.5,.05*r))+'"/>'}
+    h+='<circle stroke="none" cx="'+f(X(x))+'" cy="'+f(y)+'" r="'+f(.2*r)+'"/>';
+    v+='<circle cx="'+f(X(x))+'" cy="'+f(y)+'" r="'+f(.34*r)+'" opacity=".7"/>';
+  }
+  function branch(x,y,a,len,curv,dp,sc,fls,pf){
+    var N=Math.max(6,Math.round(len/5)),st=len/N,P=[[x,y]],Aa=[a],cx=x,cy=y,ca=a,ph=R(0,6.28),i,j,d='M'+f(X(x))+' '+f(y);
+    for(i=1;i<=N;i++){
+      ca=a+curv*i/N+Math.sin(i*.45+ph)*(dp>1?6:9);
+      var r=ca*Math.PI/180;cx+=Math.cos(r)*st;cy+=Math.sin(r)*st;
+      P.push([cx,cy]);Aa.push(ca);d+='L'+f(X(cx))+' '+f(cy);
+    }
+    h+='<path d="'+d+'" fill="none" stroke-width="'+(dp>1?1.5:dp?1:.8)+'"/>';
+    var ke=dp>1?6:dp?3:2,be=dp>1?9:5,bo=dp>1?4:3;
+    for(i=2;i<N;i++){
+      var s=(i%2)?1:-1,p=P[i],an=Aa[i],done=false;
+      for(j=0;j<fls.length;j++){
+        if(Math.round(fls[j].f*N)==i){var e=pol(p[0],p[1],an+s*48,13);ln(p[0],p[1],e[0],e[1],.9);flower(e[0],e[1],fls[j].r,an+s*48+R(-20,20)+90);done=true}
+      }
+      if(done)continue;
+      if(dp>0&&i%be==bo){
+        BC++;var sd=(BC%2)?1:-1;
+        branch(p[0],p[1],an+sd*R(36,50),dp>1?R(38,55):R(24,34),-sd*R(18,32),dp-1,sc*.92,[],pf);
+      }else if(i%ke==0){
+        var L=R(13,18)*sc*(1-.25*i/N),la=an+s*R(48,64),q=pol(p[0],p[1],la,2.2);
+        ln(p[0],p[1],q[0],q[1],.6);leaf(q[0],q[1],la,L);
+      }
+    }
+    var en=P[N];
+    if(dp==0&&rnd()<pf)flower(en[0],en[1],R(8,11)*sc,ca+90);
+    else leaf(en[0],en[1],ca,15*sc);
+  }
+  [false,true].forEach(function(m){
+    M=m;S=m?777:321;BC=0;
+    branch(60,695,-90,500,0,2,1,[{f:.72,r:12},{f:.55,r:13},{f:.38,r:21},{f:.2,r:14}],.35);
+    branch(160,250,-108,200,-14,2,.85,[{f:.55,r:11}],.35);
+    branch(55,770,-62,215,-6,2,.9,[{f:.6,r:12}],.35);
+  });
+  g.innerHTML=h;vv.innerHTML=v;
+})();
+</script>
+
+<main class="min-h-screen py-8 px-4">
+<article class="max-w-lg mx-auto bg-cream border border-gold/30">
+
+  <header class="px-6 pt-8 pb-8 text-center fade-in-up">
+    <span class="tj-box" style="height:72px;width:58px" aria-label="Monograma TJ">
+      <svg class="tj-svg" viewBox="-4 -4 108 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 18 H88 C86 24, 86 28, 88 33 C82 26, 76 22, 65 22 H55 V84 C55 96, 48 103, 38 103 V22 H35 C24 22, 18 26, 12 33 C14 28, 14 24, 12 18 Z" fill="#A38160"/>
+        <path d="M63 32 C69 32, 72 35, 72 42 V82 C72 103, 56 116, 36 116 C28 116, 22 112, 22 107 C22 102, 27 99, 32 101 C37 103, 41 106, 46 104 C56 100, 61 90, 61 78 V42 C61 36, 61 33, 63 32 Z" fill="#A38160"/>
+      </svg>
+    </span>
+    <p class="text-[10px] uppercase tracking-[0.3em] text-gold mt-5 mb-4">Odontologia • Faculdade Soberana</p>
+    <h1 class="font-script text-[44px] text-marsala leading-tight">Dra. Tainá Jatobá</h1>
+    <p class="text-[11px] uppercase tracking-[0.3em] text-marsala mt-1">Cirurgiã-Dentista</p>
+    <p class="text-[11px] uppercase tracking-[0.26em] text-gold mt-6">Turma 2026.2</p>
+  </header>
+
+  <section class="px-10 pb-8 fade-in-up">
+    <div class="max-w-[270px] mx-auto p-2 border border-gold/40 rounded-t-full">
+      <img src="foto.jpg" alt="Dra. Tainá Jatobá" class="w-full aspect-[3/4] object-cover object-top rounded-t-full">
+    </div>
+  </section>
+
+  <section class="px-8 pb-10 text-center fade-in-up">
+    <p class="font-serif italic text-[20px] leading-relaxed text-marsala">Com imensa alegria, tenho a honra de convidá-lo(a) para celebrar a minha formatura.</p>
+  </section>
+
+  <section class="px-7 py-10 text-center border-y border-gold/20 fade-in-up">
+    <h2 class="font-script text-[40px] text-marsala mb-5">Agradecimento</h2>
+    <div class="font-serif text-lg leading-relaxed space-y-4">
+      <p>A Deus, minha gratidão por conduzir meus passos, sustentar-me nos momentos difíceis e permitir que eu chegasse até aqui com fé e perseverança.</p>
+      <p>À minha família, por ser meu alicerce, pelo amor, apoio e por todos os esforços que tornaram essa conquista possível.</p>
+      <p>A todos que fizeram parte dessa trajetória e contribuíram, de alguma forma, para a realização deste sonho, minha sincera gratidão.</p>
+      <p class="italic text-marsala">Encerro este ciclo com o coração grato, a satisfação de uma etapa concluída e a certeza de que cada desafio fez parte dessa conquista. Que os próximos caminhos sejam guiados por novos propósitos, aprendizados e realizações.</p>
+    </div>
+  </section>
+
+  <section class="px-6 py-10 text-center fade-in-up">
+    <p class="text-[10px] uppercase tracking-[0.3em] text-gold">Vamos celebrar juntos</p>
+
+    <div class="mt-6 pb-8 border-b border-gold/20">
+      <h2 class="font-script text-[40px] text-marsala mb-4">Colação de Grau</h2>
+      <p class="font-serif text-xl text-marsala">15/01/2027 às 18:30</p>
+      <p class="font-serif text-xl text-marsala mt-4">Cineatro da Univasf de Petrolina</p>
+      <p class="text-xs font-light leading-relaxed mt-1">Av. José de Sá Maniçoba, s/n - Centro<br>Petrolina - PE, CEP 56304-917</p>
+      <div class="flex flex-wrap justify-center gap-3 mt-6 text-[11px] uppercase tracking-[0.18em]">
+        <a class="border border-marsala/40 text-marsala px-4 py-2.5" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cineatro+da+Univasf,+Av.+Jos%C3%A9+de+S%C3%A1+Mani%C3%A7oba,+s/n+-+Centro,+Petrolina+-+PE,+56304-917">Abrir no Maps</a>
+        <a class="bg-marsala text-cream px-4 py-2.5" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cola%C3%A7%C3%A3o+de+Grau+-+Dra.+Tain%C3%A1+Jatob%C3%A1&dates=20270115T213000Z/20270116T003000Z&location=Cineatro+da+Univasf,+Av.+Jos%C3%A9+de+S%C3%A1+Mani%C3%A7oba,+s/n+-+Centro,+Petrolina+-+PE,+56304-917&details=Cola%C3%A7%C3%A3o+de+Grau+de+Odontologia+-+Dra.+Tain%C3%A1+Jatob%C3%A1">Salvar na Agenda</a>
+      </div>
+    </div>
+
+    <div class="pt-8">
+      <h2 class="font-script text-[40px] text-marsala mb-4">Recepção</h2>
+      <p class="font-serif text-xl text-marsala">15/01/2027 às 22:00</p>
+      <p class="font-serif text-xl text-marsala mt-4">Barretus</p>
+      <p class="text-xs font-light leading-relaxed mt-1">Av. José Theodomiro de Araújo, 3 - Atrás da Banca<br>Petrolina - PE, 56308-100</p>
+      <div class="flex flex-wrap justify-center gap-3 mt-6 text-[11px] uppercase tracking-[0.18em]">
+        <a class="border border-marsala/40 text-marsala px-4 py-2.5" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Barretus+Av.+Jos%C3%A9+Theodomiro+de+Ara%C3%BAjo,+3+-+Atr%C3%A1s+da+Banca,+Petrolina+-+PE,+56308-100">Abrir no Maps</a>
+        <a class="bg-marsala text-cream px-4 py-2.5" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Recep%C3%A7%C3%A3o+de+Formatura+-+Dra.+Tain%C3%A1+Jatob%C3%A1&dates=20270116T010000Z/20270116T070000Z&location=Barretus,+Av.+Jos%C3%A9+Theodomiro+de+Ara%C3%BAjo,+3+-+Atr%C3%A1s+da+Banca,+Petrolina+-+PE,+56308-100&details=Recep%C3%A7%C3%A3o+de+Formatura+-+Dra.+Tain%C3%A1+Jatob%C3%A1">Salvar na Agenda</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 pb-10 text-center fade-in-up">
+    <h2 class="font-script text-[38px] text-marsala">Confirme sua Presença</h2>
+    <p class="font-serif italic text-marsala/75 mb-5">Sua presença tornará esse dia ainda mais especial.</p>
+    <form id="rsvp">
+      <input id="nome" required placeholder="Seu nome completo" aria-label="Seu nome completo" class="w-full bg-white border border-gold/40 px-4 py-2.5 text-sm">
+      <button class="w-full mt-3 bg-marsala text-cream text-[11px] uppercase tracking-[0.22em] py-3">Confirmar pelo WhatsApp</button>
+    </form>
+  </section>
+
+  <footer class="pb-8 text-center">
+    <span class="tj-box" style="height:36px;width:29px" aria-label="Monograma TJ">
+      <svg class="tj-svg" viewBox="-4 -4 108 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 18 H88 C86 24, 86 28, 88 33 C82 26, 76 22, 65 22 H55 V84 C55 96, 48 103, 38 103 V22 H35 C24 22, 18 26, 12 33 C14 28, 14 24, 12 18 Z" fill="#A38160"/>
+        <path d="M63 32 C69 32, 72 35, 72 42 V82 C72 103, 56 116, 36 116 C28 116, 22 112, 22 107 C22 102, 27 99, 32 101 C37 103, 41 106, 46 104 C56 100, 61 90, 61 78 V42 C61 36, 61 33, 63 32 Z" fill="#A38160"/>
+      </svg>
+    </span>
+    <p class="font-script text-3xl text-marsala mt-2">Com carinho, Tainá</p>
+  </footer>
+</article>
+</main>
+
+<script>
+document.getElementById('lacre').onclick=function(){
+  document.getElementById('capa').classList.add('aberto');
+  var o=new IntersectionObserver(function(l){l.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:.12});
+  document.querySelectorAll('.fade-in-up').forEach(function(e){o.observe(e)});
+};
+document.getElementById('rsvp').onsubmit=function(ev){
+  ev.preventDefault();
+  var n=document.getElementById('nome').value.trim();
+  var msg='Olá, Tainá! Aqui é '+n+'. Passando para confirmar minha presença na sua formatura no dia 15/01/2027 (Colação de Grau às 18:30 no Cineatro da Univasf e Recepção às 22:00 no Barretus)!';
+  window.open('https://wa.me/5574991588463?text='+encodeURIComponent(msg),'_blank');
+};
+</script>
+</body>
+</html>
